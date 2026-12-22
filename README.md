@@ -11,6 +11,23 @@ Most coding agents over-engineer simple edits: single-use wrapper functions, ver
 - **Protect the safety floor:** Never golf away auth/tenant checks, transaction boundaries, parameterized SQL, or explicit error handling.
 - **Verify narrowly:** Run the smallest relevant test/lint command and report concise file/line references plus remaining risks.
 
+## How It Works
+```mermaid
+flowchart LR
+    A[Task Prompt] --> B{Coding Agent}
+    
+    B -- Without Skill --> C["Verbose Output<br/>• Single-use wrappers<br/>• Boilerplate loops<br/>• Leftover debug logs"]
+    C --> D["❌ High Token Burn<br/>Noisy, bloated PR diff"]
+
+    B -- With lazy-precision --> E["Pragmatic Steering<br/>• Stdlib & flat guards<br/>• Safety floor preserved<br/>• Diff budget enforced"]
+    E --> F["✅ Minimal Diff<br/>~40–60% fewer lines & tokens"]
+
+    style C fill:#3b1c1c,stroke:#f85149,color:#fff
+    style D fill:#3b1c1c,stroke:#f85149,color:#fff
+    style E fill:#163322,stroke:#3fb950,color:#fff
+    style F fill:#163322,stroke:#3fb950,color:#fff
+```
+
 ## Examples
 
 ### TypeScript: Deduplicate Active Emails
