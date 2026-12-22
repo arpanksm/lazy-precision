@@ -1,0 +1,6 @@
+{
+  "name": "lazy-precision",
+  "version": "0.1.0",
+  "description": "Pragmatic coding-agent skill for minimal, behavior-equivalent diffs and lower net token usage.",
+  "skills": ["./skills/lazy-precision"]
+}

@@ -1,0 +1,3 @@
+display_name: "Lazy Precision"
+short_description: "Minimal diffs, zero bloat, same behavior"
+default_prompt: "Apply lazy-precision: reuse existing utilities, keep diffs tight, preserve safety invariants, and verify with the narrowest relevant check."

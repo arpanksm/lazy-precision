@@ -1,0 +1,13 @@
+{
+  "name": "lazy-precision-marketplace",
+  "owner": {
+    "name": "local"
+  },
+  "plugins": [
+    {
+      "name": "lazy-precision",
+      "source": "./",
+      "description": "Write concise, idiomatic code blocks while keeping safety and test invariants."
+    }
+  ]
+}
