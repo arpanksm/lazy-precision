@@ -1,6 +1,6 @@
 # lazy-precision
 
-A coding-agent skill and plugin that enforces minimal, behavior-equivalent diffs with lower net token overhead—without compressing away security, auth, concurrency, or test invariants.
+A coding-agent skill and plugin that enforces minimal, behavior-equivalent diffs with lower net token overheadw ithout compressing away security, auth, concurrency, or test invariants.
 
 ## What It Does
 Most coding agents over-engineer simple edits: single-use wrapper functions, verbose loops, leftover debug logs, and unnecessary refactors. `lazy-precision` steers agents to act like pragmatic engineers:
@@ -73,10 +73,10 @@ See `examples/anti-golf-exceptions/auth-and-sql.md` and `skills/lazy-precision/r
 - Parameterized queries and explicit error mapping.
 
 ## Repository Layout
-- `.claude-plugin/` — Plugin and marketplace manifests (`plugin.json`, `marketplace.json`)
-- `skills/lazy-precision/` — Core `SKILL.md`, `agents/openai.yaml`, `references/*.md`, and zero-dependency `scripts/*.mjs`
-- `examples/` — Before/after fixtures (`before-after-ts/`, `before-after-py/`) and escape-hatch notes (`anti-golf-exceptions/`)
-- `test/` — `node:test` suite (`skill-lint.test.mjs`, `diff-budget.test.mjs`, `examples.test.mjs`)
+- `.claude-plugin/`   Plugin and marketplace manifests (`plugin.json`, `marketplace.json`)
+- `skills/lazy-precision/`   Core `SKILL.md`, `agents/openai.yaml`, `references/*.md`, and zero-dependency `scripts/*.mjs`
+- `examples/`   Before/after fixtures (`before-after-ts/`, `before-after-py/`) and escape-hatch notes (`anti-golf-exceptions/`)
+- `test/`   `node:test` suite (`skill-lint.test.mjs`, `diff-budget.test.mjs`, `examples.test.mjs`)
 
 ## Install & Use
 
@@ -84,7 +84,7 @@ See `examples/anti-golf-exceptions/auth-and-sql.md` and `skills/lazy-precision/r
 Copy or symlink `skills/lazy-precision` into your coding agent's skills directory (or load `.claude-plugin/plugin.json` if your client supports plugins), then start a fresh session so `SKILL.md` and `agents/openai.yaml` are picked up.
 
 ### Other Coding Agents / IDE Chats
-For tools that do not auto-discover `SKILL.md`, copy the contents of `skills/lazy-precision/SKILL.md` (and `references/safety-floor.md` if needed) into your project's instruction file (`AGENTS.md`, `CLAUDE.md`, or equivalent). Note that Markdown rules are advisory—use the scripts below in your shell or CI to enforce diff budgets deterministically.
+For tools that do not auto-discover `SKILL.md`, copy the contents of `skills/lazy-precision/SKILL.md` (and `references/safety-floor.md` if needed) into your project's instruction file (`AGENTS.md`, `CLAUDE.md`, or equivalent). Note that Markdown rules are advisory use the scripts below in your shell or CI to enforce diff budgets deterministically.
 
 ## Run Checks & Scripts
 
@@ -103,4 +103,4 @@ node skills\lazy-precision\scripts\verify-suite.mjs "node --test test\*.test.mjs
 ```
 
 ## License
-MIT — see [LICENSE](LICENSE).
+MIT   see [LICENSE](LICENSE).
